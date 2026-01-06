@@ -1,0 +1,21 @@
+{
+  "name": "notion-to-markdown",
+  "version": "1.0.0",
+  "description": "Export Notion pages to Markdown files",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "export": "node src/index.js"
+  },
+  "keywords": [
+    "notion",
+    "markdown",
+    "export"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.5"
+  }
+}
